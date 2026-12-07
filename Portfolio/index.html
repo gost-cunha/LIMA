@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Igor: 'Este é o meu portfólio'">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Igor | Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Igor<span>.</span></h1>
+
+        <nav>
+            <a href="#sobre">Sobre</a>
+            <a href="#skills">Skills</a>
+            <a href="#projetos">Projetos</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="sobre" id="sobre">
+            <img src="assets/perfil.jpg" alt="Foto para representação do dev">
+            <h1>Olá, eu sou o <span>Igor</span>!</h1>
+            <p>Eu sou um desenvolvedor de 16 anos que gosta bastante de tecnologia e tem uma grande vontade de se
+                profissionalizar em DS (Desenvolvimento de Sistemas).</p>
+            <a href="#projetos">Conhecer projetos <span>→</span></a>
+        </section>
+
+        <section class="skills" id="skills">
+            <h1>Minhas <span>Skills</span></h1>
+
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>MySQL</li>
+                <li>PHP</li>
+                <li>PYTHON</li>
+            </ul>
+        </section>
+
+        <section class="projetos" id="projetos">
+            <h1>Meus <span>Projetos</span></h1>
+
+            <div class="tabelas-projetos">
+                <div>
+                    <img src="assets/projeto1.jpg" alt="Imagem projeto #1">
+                    <h1>Projeto <span>#1</span></h1>
+                    <p>Projeto usando HTML, CSS e JAVASCRIPT</p>
+                    <a href="#">Visitar projeto ↗</a>
+                </div>
+                <div>
+                    <img src="assets/projeto2.jpg" alt="Imagem projeto #2">
+                    <h1>Projeto <span>#2</span></h1>
+                    <p>Projeto usando MySQL</p>
+                    <a href="#">Visitar projeto ↗</a>
+                </div>
+                <div>
+                    <img src="assets/projeto3.jpg" alt="Imagem projeto #3">
+                    <h1>Projeto <span>#3</span></h1>
+                    <p>Projeto usando PHP</p>
+                    <a href="#">Visitar projeto ↗</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="contato" id="contato">
+            <h1>Entre em <span>Contato</span></h1>
+            <p>Preencha o formulário com suas informações corretamente.</p>
+
+            <form>
+                <label>Nome:</label>
+                <input type="text" placeholder="Seu nome" required>
+
+                <label>Email:</label>
+                <input type="email" placeholder="contato@seuemail.com" required>
+
+                <label>Assunto:</label>
+                <textarea rows="10" cols="70" placeholder="Deixe o assunto do contato aqui"></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <h1>Igor<span>.</span></h1>
+
+        <ul>
+            <li><a href="sobre">Sobre</a></li>
+            <li><a href="skills">Skills</a></li>
+            <li><a href="projetos">Projetos</a></li>
+            <li><a href="contato">Contato</a></li>
+        </ul>
+    </footer>
+</body>
+
+</html>
